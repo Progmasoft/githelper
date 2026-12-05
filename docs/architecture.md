@@ -3,6 +3,8 @@
 
 # Architecture
 
+[Français](architecture_fr-FR.md)
+
 | Package | What it does |
 | --- | --- |
 | `cmd/githelper` | The entry point. |

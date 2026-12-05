@@ -3,6 +3,8 @@
 
 # githelper documentation
 
+[Français](README_fr-FR.md)
+
 | Document | What it covers |
 | --- | --- |
 | [Architecture](architecture.md) | the packages, how commands reach Git, and the guards |

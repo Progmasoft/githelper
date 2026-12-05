@@ -3,6 +3,8 @@
 
 # githelper
 
+[Français](README_fr-FR.md)
+
 githelper is a guarded Git workflow for topic branches and pull requests. It stages safely, commits the message as
 written, and pushes without ever forcing, so remote history is never rewritten. It keeps generated output and the
 private notes of coding agents (`.claude/`, `.codex/`) out of the index, and it refuses to commit on the default

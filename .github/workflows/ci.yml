@@ -42,6 +42,17 @@ jobs:
         shell: bash
         run: test -z "$(gofmt -l .)"
 
+  translations:
+    name: Translations
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Every document has a French translation that is not stale
+        run: python3 helpers/check-translations.py --language fr-FR
+
   install-posix:
     name: install.sh (${{ matrix.os }})
     strategy:
