@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Progmasoft <support@progmasoft.com>
 # SPDX-License-Identifier: MIT-0
-"""Checks that every English document has a translation that is not stale.
+"""
+Checks that every English document has a translation that is not stale.
 
 The English documents are README.md at the root and every Markdown file below docs/. Each has a translation beside it
 for every language given, named with the language before the extension: README_fr-FR.md, docs/architecture_fr-FR.md.
@@ -102,7 +103,7 @@ def stamp(root, path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
+    parser = argparse.ArgumentParser(description=__doc__.strip().split("\n\n", 1)[0])
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="the repository (default: the working directory)")
     parser.add_argument("--language", action="append", required=True, help="a language, such as fr-FR; repeatable")
     parser.add_argument("--stamp", metavar="TRANSLATION", help="write the current hash into this translation")
